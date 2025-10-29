@@ -42,7 +42,7 @@ Molecular reactivity properties are calculated using the Koopmans approximation 
 
 This tool is developed entirely with client-side **HTML, CSS, and JavaScript**, therefore it does not require any server or compilation steps.
 
-1.  Download the `CDFT_TR.html` file.
+1.  Download the `CDFT_ENG.html` file.
 2.  Open the file in any modern web browser (Chrome, Firefox, Edge, etc.).
 3.  Enter the required $E_{\text{HOMO}}$ and $E_{\text{LUMO}}$ values.
 4.  Select the input unit (eV or Hartree).
@@ -51,5 +51,6 @@ This tool is developed entirely with client-side **HTML, CSS, and JavaScript**, 
 The results, along with descriptive titles and units, will be displayed instantly in eV.
 
 ---
+
 
 👨‍💻 Developer: Emre Can Buluz (In Silico Design)
